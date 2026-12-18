@@ -1,0 +1,35 @@
+{
+    "name": "عربيتي",
+    "short_name": "عربيتي",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#E86A17",
+    "theme_color": "#E86A17",
+    "description": "تطبيق عربي لمصاريف العربية والبنزين والصيانة والمستندات",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
