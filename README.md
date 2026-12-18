@@ -8,8 +8,6 @@ https://jasser7.github.io/arabity-demo/
 
 ## الكود المصدري
 
-الكود الكامل في مستودع التطبيق الرئيسي:
-
-https://github.com/Jasser7/arabity-car
+الكود خاص، والديمو ده للتجربة بس.
 
 > هذا المستودع يحتوي فقط على ملفات نسخة الويب المنشورة (GitHub Pages).
