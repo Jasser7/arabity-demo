@@ -83,12 +83,27 @@
     <p>عربيتي تطبيق عربي لحساب مصاريف العربية: بنزين، صيانة، مصاريف متنوعة، ومستندات ومواعيد، مع ميزانية شهرية وإحصاءات. الحساب اختياري والتطبيق شغال محليًا من غيره.</p>
     <div class="ldr"></div>
     <span class="ldr-note">جاري التحميل…</span>
+    <div id="si-fail" style="display:none;max-width:34em;font-size:14px;line-height:1.9;color:#4B5563">
+      التطبيق بياخد وقت أطول من المتوقع. لو الشاشة فضلت كده، اضغط «إعادة المحاولة».
+      <div style="margin-top:14px">
+        <button type="button" onclick="location.reload()"
+          style="font:inherit;font-weight:700;color:#fff;background:#B4552F;border:0;border-radius:999px;padding:12px 26px;cursor:pointer">
+          إعادة المحاولة
+        </button>
+      </div>
+    </div>
   </div>
   <script>
     (function () {
-      function drop() { var el = document.getElementById('static-intro'); if (el) el.remove(); }
+      var intro = document.getElementById('static-intro');
+      function drop() { if (intro) intro.remove(); }
       window.addEventListener('flutter-first-frame', drop);
-      // keep the loading layer until the app paints: no timeout fallback
+      // if the app still has not painted after 20s, show a clear message and a retry button
+      setTimeout(function () {
+        if (!intro || !document.body.contains(intro)) return;
+        var box = document.getElementById('si-fail');
+        if (box) box.style.display = 'block';
+      }, 20000);
     })();
   </script>
 <script src="flutter_bootstrap.js?v=3" async></script>
