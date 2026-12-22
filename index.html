@@ -88,7 +88,7 @@
     (function () {
       function drop() { var el = document.getElementById('static-intro'); if (el) el.remove(); }
       window.addEventListener('flutter-first-frame', drop);
-      setTimeout(drop, 10000);
+      // keep the loading layer until the app paints: no timeout fallback
     })();
   </script>
 <script src="flutter_bootstrap.js" async></script>
